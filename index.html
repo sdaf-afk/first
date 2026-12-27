@@ -1,11 +1,108 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    <h1>hello world</h1>
-</body>
-</html>
+
+<section id="teen-fashion" class="section">
+  <h2>Мода підлітків 2026–2027 💚</h2>
+  <p>
+    Стиль для підлітків — це комфорт, індивідуальність,
+    цікаві поєднання та трохи сміливості.
+  </p>
+
+  <div class="grid">
+
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=700"
+           alt="Підлітковий повсякденний стиль">
+      <h3>Що буде круто 🔥</h3>
+      <ul>
+        <li>Широкі джинси та baggy pants</li>
+        <li>Вільні худі та світшоти</li>
+        <li>Футболки oversize</li>
+        <li>Кардигани та кофти на блискавці</li>
+        <li>Спортивні костюми в спокійних кольорах</li>
+        <li>Кросівки ретро-стилю</li>
+        <li>Сумки через плече та шопери</li>
+        <li>Багатошарові образи</li>
+      </ul>
+      <p><b>Кольори:</b> м'ятний, молочний, шоколадний,
+      сірий, бордовий, блакитний.</p>
+    </article>
+
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700"
+           alt="Молодіжний одяг">
+      <h3>Що буде нормально 👍</h3>
+      <ul>
+        <li>Прямі джинси</li>
+        <li>Базові однотонні футболки</li>
+        <li>Лонгсліви</li>
+        <li>Спідниці міді та міні</li>
+        <li>Класичні сорочки</li>
+        <li>Зручні кеди</li>
+        <li>Мінімалістичні прикраси</li>
+        <li>Одяг у стилі casual</li>
+      </ul>
+      <p><b>Порада:</b> прості речі легко поєднувати
+      між собою, тому вони завжди виручають.</p>
+    </article>
+
+    <article class="card">
+      <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=700"
+           alt="Модний образ">
+      <h3>Що вже виглядає не дуже 😬</h3>
+      <ul>
+        <li>Занадто багато великих логотипів в одному образі</li>
+        <li>Джинси з надмірною кількістю потертостей</li>
+        <li>Одяг, який зовсім не підходить за розміром</li>
+        <li>Забагато яскравих кольорів одночасно</li>
+        <li>Надмірна кількість масивних аксесуарів</li>
+        <li>Речі, які незручно носити</li>
+      </ul>
+      <p><b>Важливо:</b> це не суворі заборони — мода
+      змінюється, а власний стиль важливіший за тренди.</p>
+    </article>
+
+  </div>
+</section>
+
+<style>
+  #teen-fashion {
+    padding: 40px 20px;
+    background: #edf8f3;
+    border-radius: 20px;
+    color: #29483e;
+  }
+
+  #teen-fashion h2 {
+    text-align: center;
+    color: #477c69;
+    font-size: 30px;
+  }
+
+  #teen-fashion .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 22px;
+    margin-top: 25px;
+  }
+
+  #teen-fashion .card {
+    background: #ffffff;
+    padding: 18px;
+    border-radius: 16px;
+    box-shadow: 0 4px 15px #b7d6c655;
+  }
+
+  #teen-fashion .card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    border-radius: 12px;
+  }
+
+  #teen-fashion .card h3 {
+    color: #528b75;
+  }
+
+  #teen-fashion li {
+    margin-bottom: 8px;
+  }
+</style>
