@@ -1,108 +1,361 @@
 
-<section id="teen-fashion" class="section">
-  <h2>Мода підлітків 2026–2027 💚</h2>
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MINT EDIT | Fashion 2026–2027</title>
+
+<style>
+:root {
+  --mint: #dcefe7;
+  --sage: #9bb9a9;
+  --cream: #fafbf8;
+  --dark: #31594d;
+  --text: #26352f;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--cream);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+header {
+  background: var(--mint);
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo {
+  font-size: 27px;
+  font-weight: bold;
+  color: var(--dark);
+  letter-spacing: 4px;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--dark);
+  margin: 10px;
+  font-size: 14px;
+}
+
+.hero {
+  min-height: 480px;
+  padding: 90px 8%;
+  background: linear-gradient(120deg, #dcefe7, #f4eee5);
+}
+
+.hero h1 {
+  font-size: 65px;
+  color: var(--dark);
+  line-height: 1.1;
+}
+
+.hero p {
+  max-width: 500px;
+  margin: 20px 0;
+  color: #62756b;
+}
+
+.btn {
+  display: inline-block;
+  padding: 13px 25px;
+  background: var(--dark);
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  margin-top: 15px;
+}
+
+section {
+  padding: 70px 8%;
+}
+
+h2 {
+  font-size: 38px;
+  color: var(--dark);
+  margin-bottom: 25px;
+}
+
+.subtitle {
+  color: #78877f;
+  margin-bottom: 30px;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 15px #00000008;
+  padding-bottom: 20px;
+}
+
+.card img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+}
+
+.card h3 {
+  color: var(--dark);
+  margin: 15px;
+}
+
+.card p {
+  margin: 10px 15px;
+  font-size: 14px;
+  color: #718078;
+}
+
+.price {
+  margin: 15px;
+  font-weight: bold;
+  color: var(--dark);
+  font-size: 18px;
+}
+
+.buy {
+  display: block;
+  margin: 15px;
+  padding: 10px;
+  text-align: center;
+  text-decoration: none;
+  border: 1px solid var(--sage);
+  color: var(--dark);
+  border-radius: 25px;
+}
+
+.buy:hover {
+  background: var(--mint);
+}
+
+.anti {
+  background: #f0eee9;
+}
+
+.kids {
+  background: #edf5f0;
+}
+
+footer {
+  background: var(--dark);
+  color: white;
+  text-align: center;
+  padding: 30px;
+  font-size: 13px;
+}
+
+@media(max-width:600px) {
+  .hero h1 {
+    font-size: 43px;
+  }
+
+  header {
+    gap: 15px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 5px;
+  }
+
+  h2 {
+    font-size: 29px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">MINT EDIT.</div>
+
+  <nav>
+    <a href="#trends">Тренди</a>
+    <a href="#anti">Антитренди</a>
+    <a href="#women">Жінкам</a>
+    <a href="#kids">Дітям</a>
+  </nav>
+</header>
+
+<div class="hero">
+  <h1>Fashion<br>2026–2027</h1>
+
   <p>
-    Стиль для підлітків — це комфорт, індивідуальність,
-    цікаві поєднання та трохи сміливості.
+    Відкрий світ сучасної моди.
+    Найактуальніші силуети, кольори,
+    тканини та стильні образи для
+    дорослих і дітей.
   </p>
 
-  <div class="grid">
+  <a href="#trends" class="btn">Дослідити тренди</a>
+</div>
 
-    <article class="card">
-      <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=700"
-           alt="Підлітковий повсякденний стиль">
-      <h3>Що буде круто 🔥</h3>
-      <ul>
-        <li>Широкі джинси та baggy pants</li>
-        <li>Вільні худі та світшоти</li>
-        <li>Футболки oversize</li>
-        <li>Кардигани та кофти на блискавці</li>
-        <li>Спортивні костюми в спокійних кольорах</li>
-        <li>Кросівки ретро-стилю</li>
-        <li>Сумки через плече та шопери</li>
-        <li>Багатошарові образи</li>
-      </ul>
-      <p><b>Кольори:</b> м'ятний, молочний, шоколадний,
-      сірий, бордовий, блакитний.</p>
-    </article>
+<section id="trends">
+  <h2>Тренди 2026–2027</h2>
+  <p class="subtitle">
+    Речі, які варто додати до гардероба.
+  </p>
 
-    <article class="card">
-      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700"
-           alt="Молодіжний одяг">
-      <h3>Що буде нормально 👍</h3>
-      <ul>
-        <li>Прямі джинси</li>
-        <li>Базові однотонні футболки</li>
-        <li>Лонгсліви</li>
-        <li>Спідниці міді та міні</li>
-        <li>Класичні сорочки</li>
-        <li>Зручні кеди</li>
-        <li>Мінімалістичні прикраси</li>
-        <li>Одяг у стилі casual</li>
-      </ul>
-      <p><b>Порада:</b> прості речі легко поєднувати
-      між собою, тому вони завжди виручають.</p>
-    </article>
+  <div class="products">
 
-    <article class="card">
-      <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=700"
-           alt="Модний образ">
-      <h3>Що вже виглядає не дуже 😬</h3>
-      <ul>
-        <li>Занадто багато великих логотипів в одному образі</li>
-        <li>Джинси з надмірною кількістю потертостей</li>
-        <li>Одяг, який зовсім не підходить за розміром</li>
-        <li>Забагато яскравих кольорів одночасно</li>
-        <li>Надмірна кількість масивних аксесуарів</li>
-        <li>Речі, які незручно носити</li>
-      </ul>
-      <p><b>Важливо:</b> це не суворі заборони — мода
-      змінюється, а власний стиль важливіший за тренди.</p>
-    </article>
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=600" alt="Жакет">
+      <h3>Приталені жакети</h3>
+      <p>Костюмна тканина, віскоза, вовна.</p>
+      <p>Кольори: м'ятний, молочний, графіт.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600" alt="Модний образ">
+      <h3>Аквамаринові відтінки</h3>
+      <p>М'ята, аква, небесно-блакитний.</p>
+      <p>Поєднання з бежевим і шоколадним.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=600" alt="Сукня">
+      <h3>Сукні міді</h3>
+      <p>Сатин, віскоза, м'який трикотаж.</p>
+      <p>Драпірування та мінімалізм.</p>
+    </div>
 
   </div>
 </section>
 
-<style>
-  #teen-fashion {
-    padding: 40px 20px;
-    background: #edf8f3;
-    border-radius: 20px;
-    color: #29483e;
-  }
+<section id="anti" class="anti">
+  <h2>Антитренди</h2>
+  <p class="subtitle">
+    Речі, які поступово втрачають актуальність.
+  </p>
 
-  #teen-fashion h2 {
-    text-align: center;
-    color: #477c69;
-    font-size: 30px;
-  }
+  <div class="products">
 
-  #teen-fashion .grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-    gap: 22px;
-    margin-top: 25px;
-  }
+    <div class="card">
+      <h3>Надмірно рвані джинси</h3>
+      <p>Краще обрати прямий денім без зайвого декору.</p>
+    </div>
 
-  #teen-fashion .card {
-    background: #ffffff;
-    padding: 18px;
-    border-radius: 16px;
-    box-shadow: 0 4px 15px #b7d6c655;
-  }
+    <div class="card">
+      <h3>Великі логотипи</h3>
+      <p>Заміни надмірні написи лаконічними деталями.</p>
+    </div>
 
-  #teen-fashion .card img {
-    width: 100%;
-    height: 210px;
-    object-fit: cover;
-    border-radius: 12px;
-  }
+    <div class="card">
+      <h3>Незручна синтетика</h3>
+      <p>Обирай якісні тканини, приємні до тіла.</p>
+    </div>
 
-  #teen-fashion .card h3 {
-    color: #528b75;
-  }
+  </div>
+</section>
 
-  #teen-fashion li {
-    margin-bottom: 8px;
-  }
-</style>
+<section id="women">
+  <h2>Одяг для жінок</h2>
+  <p class="subtitle">Стильні речі та приблизні ціни.</p>
+
+  <div class="products">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1598554747436-c9293d6a588f?w=600" alt="Жакет">
+      <h3>Жакет</h3>
+      <p>Тканина: віскоза, вовна.</p>
+      <p>Кольори: м'ята, молочний, сірий.</p>
+      <div class="price">2 000–5 500 грн</div>
+      <a class="buy" href="https://www2.hm.com/uk_ua/" target="_blank">Купити в H&M</a>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=600" alt="Штани">
+      <h3>Широкі штани</h3>
+      <p>Тканина: льон, віскоза.</p>
+      <p>Кольори: бежевий, сірий, шавлія.</p>
+      <div class="price">900–3 900 грн</div>
+      <a class="buy" href="https://www.reserved.com/ua/uk/" target="_blank">Купити в Reserved</a>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=600" alt="Сукня">
+      <h3>Сукня міді</h3>
+      <p>Тканина: сатин, віскоза.</p>
+      <p>Кольори: аква, бордо, шоколад.</p>
+      <div class="price">1 200–4 500 грн</div>
+      <a class="buy" href="https://www.zara.com/ua/" target="_blank">Купити в Zara</a>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=600" alt="Джинси">
+      <h3>Прямі джинси</h3>
+      <p>Тканина: бавовняний денім.</p>
+      <p>Кольори: синій, блакитний, сірий.</p>
+      <div class="price">800–3 000 грн</div>
+      <a class="buy" href="https://www.levi.com/" target="_blank">Купити в Levi's</a>
+    </div>
+
+  </div>
+</section>
+
+<section id="kids" class="kids">
+  <h2>Дитяча мода</h2>
+  <p class="subtitle">
+    Комфортний, красивий і сучасний одяг для дітей.
+  </p>
+
+  <div class="products">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=600" alt="Дитячий комплект">
+      <h3>Бавовняний комплект</h3>
+      <p>Тканина: бавовна, футер.</p>
+      <p>Кольори: м'ята, кремовий, блакитний.</p>
+      <div class="price">500–1 500 грн</div>
+      <a class="buy" href="https://www2.hm.com/uk_ua/kids.html" target="_blank">Купити дитячий одяг</a>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1519457431-44ccd64a579b?w=600" alt="Дитячий кардиган">
+      <h3>М'який кардиган</h3>
+      <p>Тканина: бавовняний трикотаж.</p>
+      <p>Кольори: шавлія, молочний, бузок.</p>
+      <div class="price">450–1 200 грн</div>
+      <a class="buy" href="https://www.reserved.com/ua/uk/kids" target="_blank">Купити в Reserved</a>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1503919005314-30d93d07d823?w=600" alt="Дитяча куртка">
+      <h3>Легка куртка</h3>
+      <p>Тканина: бавовна, технічна суміш.</p>
+      <p>Кольори: м'ята, пісочний, синій.</p>
+      <div class="price">700–2 200 грн</div>
+      <a class="buy" href="https://www.zara.com/ua/" target="_blank">Купити в Zara</a>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>MINT EDIT. Fashion 2026–2027</p>
+  <p>Мода, натхнення та твій власний стиль 🌿</p>
+  <p>Ціни приблизні. Фото ілюстративні.</p>
+</footer>
+
+</body>
+</html>
